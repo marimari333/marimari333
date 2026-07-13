@@ -1,16 +1,16 @@
-## Hi there 👋
+# 👩🏻‍💻 Maria Fernanda
 
-<!--
-**marimari333/marimari333** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`Desenvolvedora BackEnd`**
 
-Here are some ideas to get you started:
+Me chamo Maria Fernanda L. Godoy, tenho 16 anos, sou natural da região do ABC Paulista e atualmente resido em Birigui, São Paulo. Estou cursando o Ensino Médio Técnico em Ciências Humanas do Desenvolvimento Social na ETEC. Movida pela paixão por tecnologia e inovação, dedico-me ao desenvolvimento de projetos práticos como forma de consolidar meu aprendizado, aprimorar minhas habilidades técnicas e criar soluções que se destaquem no mercado de desenvolvimento de software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
